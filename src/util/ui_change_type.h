@@ -1,0 +1,16 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+// Copyright (c) 2012-2020 The Bitcoin Core developers
+// Distributed under the MIT software license, see the accompanying
+// file COPYING or http://www.opensource.org/licenses/mit-license.php.
+
+#ifndef KWALACOIN_UTIL_UI_CHANGE_TYPE_H
+#define KWALACOIN_UTIL_UI_CHANGE_TYPE_H
+
+/** General change type (added, updated, removed). */
+enum ChangeType {
+    CT_NEW,
+    CT_UPDATED,
+    CT_DELETED
+};
+
+#endif // KWALACOIN_UTIL_UI_CHANGE_TYPE_H
